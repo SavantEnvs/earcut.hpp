@@ -1,0 +1,9 @@
+project: savantenvs/earcut.hpp
+target: fuzz_earcut
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_earcut/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_earcut
+    libfuzzer: true
+    timeout: 10
